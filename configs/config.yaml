@@ -1,0 +1,42 @@
+app:
+  name: api
+  env: development
+  port: 8080
+
+log:
+  level: info
+  format: json
+
+db:
+  driver: sqlite
+  dsn: file:./data/dev.db?_fk=1&cache=shared&mode=rwc
+  maxopenconns: 10
+  maxidleconns: 5
+  connmaxlifetime: 30m
+
+redis:
+  addr: redis:6379
+  password: ""
+  db: 0
+
+asynq:
+  enabled: false
+  concurrency: 5
+  queues:
+    default: 1
+
+ratelimiter:
+  enabled: false
+  rate: 100-M
+  burst: 100
+  store: memory
+
+metrics:
+  enabled: true
+  path: /metrics
+
+cors:
+  allowedorigins: ["*"]
+  allowedmethods: ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"]
+  allowedheaders: ["Authorization", "Content-Type", "X-Request-ID"]
+  allowcredentials: true

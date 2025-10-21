@@ -1,0 +1,28 @@
+# Binaries
+/bin/
+/bin
+/bin/*
+api/bin/
+
+# Go build cache
+*.out
+*.test
+
+# Editors
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Env files
+.env
+configs/.env
+configs/.env.local
+
+# Data
+/data/
+api/data/
+
+# Vendor
+vendor/
