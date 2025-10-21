@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.env
+.venv
+venv/
+ENV/
+
+# SQLite
+*.sqlite3
+/app/data/
+
+# Local storage and temp
+storage/
+tmp/
+**/tmp_test*/
+
+# VSCode
+.vscode/
+
+# Mac
+.DS_Store
