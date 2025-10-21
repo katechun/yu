@@ -1,0 +1,17 @@
+{
+  "app": {
+    "title": "Admin Panel",
+    "logout": "Logout",
+    "login": "Login",
+    "username": "Username",
+    "password": "Password",
+    "welcome": "Welcome back"
+  },
+  "nav": {
+    "home": "Home"
+  },
+  "login": {
+    "remember": "Remember me",
+    "submit": "Login"
+  }
+}

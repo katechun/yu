@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Theme tokens (can be mapped to Ant Design Vue tokens if needed) */
+  --color-primary: 22 119 255; /* #1677ff */
+  --color-primary-50: 232 244 255;
+  --color-primary-100: 205 230 255;
+}
+
+html, body, #app {
+  height: 100%;
+}
+
+body {
+  @apply bg-gray-50 text-gray-900 antialiased;
+}
+
+/***** Utilities *****/
+.container-app {
+  @apply max-w-[1440px] mx-auto px-4;
+}
