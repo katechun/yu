@@ -1,0 +1,9 @@
+{
+  "nav": { "home": "首页", "voyages": "航程", "profile": "个人", "auth": "登录" },
+  "action": { "retry": "重试", "backHome": "返回首页", "darkOn": "深色", "darkOff": "浅色" },
+  "error": { "title": "出错了" },
+  "home": { "title": "欢迎", "welcome": "这是一个基于 Vue3 + Vite + TS + Ant Design Vue + Tailwind 的脚手架", "description": "Tailwind 与 Ant Design Vue 一起工作" },
+  "voyages": { "title": "航程" },
+  "profile": { "title": "个人主页", "placeholder": "即将推出" },
+  "auth": { "title": "登录", "username": "用户名", "password": "密码", "signIn": "登录" }
+}
