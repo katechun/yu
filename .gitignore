@@ -1,0 +1,68 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+pnpm-lock.yaml
+.yarn/
+.yarnrc.yml
+
+# Build outputs
+build/
+dist/
+.out/
+.next/
+.cache/
+coverage/
+.nyc_output/
+*.tsbuildinfo
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+pytest.cache/
+
+# Go
+bin/
+vendor/
+
+# Rust
+/target/
+
+# Java
+*.class
+.mvn/
+.target/
+
+# Env
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+*.pid
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+**/docker-data/
+*.pid
+
+# Misc
+.sass-cache/
+.eslintcache
