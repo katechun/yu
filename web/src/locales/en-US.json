@@ -1,0 +1,9 @@
+{
+  "nav": { "home": "Home", "voyages": "Voyages", "profile": "Profile", "auth": "Auth" },
+  "action": { "retry": "Retry", "backHome": "Back Home", "darkOn": "Dark", "darkOff": "Light" },
+  "error": { "title": "Something went wrong" },
+  "home": { "title": "Welcome", "welcome": "This is a scaffold using Vue3 + Vite + TS + Ant Design Vue + Tailwind", "description": "Tailwind working with Ant Design Vue" },
+  "voyages": { "title": "Voyages" },
+  "profile": { "title": "Profile", "placeholder": "Coming soon" },
+  "auth": { "title": "Sign In", "username": "Username", "password": "Password", "signIn": "Sign In" }
+}

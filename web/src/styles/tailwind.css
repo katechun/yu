@@ -1,0 +1,17 @@
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-brand: #1677ff;
+  --color-brand-foreground: #ffffff;
+  color-scheme: light;
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+/* Global helpers */
+.container {
+  @apply mx-auto px-4;
+}
