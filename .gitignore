@@ -1,0 +1,25 @@
+# Node
+node_modules/
+.npm/
+.pnpm-store/
+
+# Vite
+/dist/
+.vite/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor
+.vscode/
+.idea/
+
+# Env
+.env
+.env.*
+
+# Mac/OS
+.DS_Store
