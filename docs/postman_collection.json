@@ -1,0 +1,104 @@
+{
+  "info": {
+    "name": "Maritime Platform API - Phase 3",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Auth Register",
+      "request": {
+        "method": "POST",
+        "header": [ { "key": "Content-Type", "value": "application/json" } ],
+        "url": { "raw": "{{baseUrl}}/auth/register", "host": ["{{baseUrl}}"], "path": ["auth","register"] },
+        "body": { "mode": "raw", "raw": "{\n  \"email\": \"user@example.com\",\n  \"password\": \"pass\",\n  \"role\": \"captain\"\n}" }
+      }
+    },
+    {
+      "name": "Auth Login",
+      "request": {
+        "method": "POST",
+        "header": [ { "key": "Content-Type", "value": "application/json" } ],
+        "url": { "raw": "{{baseUrl}}/auth/login", "host": ["{{baseUrl}}"], "path": ["auth","login"] },
+        "body": { "mode": "raw", "raw": "{\n  \"email\": \"admin@example.com\",\n  \"password\": \"adminpass\"\n}" }
+      }
+    },
+    {
+      "name": "Auth Refresh",
+      "request": {
+        "method": "POST",
+        "header": [ { "key": "Content-Type", "value": "application/json" } ],
+        "url": { "raw": "{{baseUrl}}/auth/refresh", "host": ["{{baseUrl}}"], "path": ["auth","refresh"] },
+        "body": { "mode": "raw", "raw": "{\n  \"token\": \"<refreshToken>\"\n}" }
+      }
+    },
+    {
+      "name": "List Captains [admin]",
+      "request": {
+        "method": "GET",
+        "header": [ { "key": "Authorization", "value": "Bearer {{accessToken}}" } ],
+        "url": { "raw": "{{baseUrl}}/captains", "host": ["{{baseUrl}}"], "path": ["captains"] }
+      }
+    },
+    {
+      "name": "Create Captain [admin]",
+      "request": {
+        "method": "POST",
+        "header": [ { "key": "Authorization", "value": "Bearer {{accessToken}}" }, { "key": "Content-Type", "value": "application/json" } ],
+        "url": { "raw": "{{baseUrl}}/captains", "host": ["{{baseUrl}}"], "path": ["captains"] },
+        "body": { "mode": "raw", "raw": "{\n  \"email\": \"cap@example.com\",\n  \"password\": \"capPass\"\n}" }
+      }
+    },
+    {
+      "name": "Captain Update KYC [self|admin]",
+      "request": {
+        "method": "PUT",
+        "header": [ { "key": "Authorization", "value": "Bearer {{accessToken}}" }, { "key": "Content-Type", "value": "application/json" } ],
+        "url": { "raw": "{{baseUrl}}/captains/:id", "host": ["{{baseUrl}}"], "path": ["captains", ":id"] },
+        "body": { "mode": "raw", "raw": "{\n  \"kyc\": {\n    \"fullName\": \"Captain Name\",\n    \"dateOfBirth\": \"1980-01-01\",\n    \"address\": {\n      \"line1\": \"123 Ocean Ave\",\n      \"city\": \"Harbor\",\n      \"state\": \"CA\",\n      \"postalCode\": \"90210\",\n      \"country\": \"USA\"\n    },\n    \"idNumber\": \"ABC12345\",\n    \"idDocRef\": \"https://files.example.com/doc\",\n    \"documents\": [\"https://files.example.com/doc\"]\n  }\n}" }
+      }
+    },
+    {
+      "name": "List Boats",
+      "request": {
+        "method": "GET",
+        "header": [ { "key": "Authorization", "value": "Bearer {{accessToken}}" } ],
+        "url": { "raw": "{{baseUrl}}/boats", "host": ["{{baseUrl}}"], "path": ["boats"] }
+      }
+    },
+    {
+      "name": "Create Boat [captain|admin]",
+      "request": {
+        "method": "POST",
+        "header": [ { "key": "Authorization", "value": "Bearer {{accessToken}}" }, { "key": "Content-Type", "value": "application/json" } ],
+        "url": { "raw": "{{baseUrl}}/boats", "host": ["{{baseUrl}}"], "path": ["boats"] },
+        "body": { "mode": "raw", "raw": "{\n  \"name\": \"Sea Ray\",\n  \"registrationNumber\": \"SR-100\",\n  \"capacity\": 10\n}" }
+      }
+    },
+    {
+      "name": "Create Voyage [captain]",
+      "request": {
+        "method": "POST",
+        "header": [ { "key": "Authorization", "value": "Bearer {{accessToken}}" }, { "key": "Content-Type", "value": "application/json" } ],
+        "url": { "raw": "{{baseUrl}}/voyages", "host": ["{{baseUrl}}"], "path": ["voyages"] },
+        "body": { "mode": "raw", "raw": "{\n  \"boatId\": \"<boatId>\",\n  \"origin\": \"Port A\",\n  \"destination\": \"Port B\",\n  \"departureTime\": \"2025-01-01T10:00:00.000Z\",\n  \"arrivalTime\": \"2025-01-01T12:00:00.000Z\"\n}" }
+      }
+    },
+    {
+      "name": "Approve Voyage [admin]",
+      "request": {
+        "method": "PUT",
+        "header": [ { "key": "Authorization", "value": "Bearer {{accessToken}}" } ],
+        "url": { "raw": "{{baseUrl}}/voyages/:id/approve", "host": ["{{baseUrl}}"], "path": ["voyages", ":id", "approve"] }
+      }
+    },
+    {
+      "name": "Audit Logs [admin]",
+      "request": {
+        "method": "GET",
+        "header": [ { "key": "Authorization", "value": "Bearer {{accessToken}}" } ],
+        "url": { "raw": "{{baseUrl}}/admin/audit", "host": ["{{baseUrl}}"], "path": ["admin","audit"] }
+      }
+    }
+  ],
+  "variable": [ { "key": "baseUrl", "value": "http://localhost:3000" }, { "key": "accessToken", "value": "" } ]
+}
