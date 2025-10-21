@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Production build
+/dist/
+**/dist/
+/build/
+**/build/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor directories and files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Local environment files
+.env.local
+.env.*.local
+**/.env.local
+**/.env.*.local
+
+# Cache
+.cache/
+.tmp/
+.eslintcache
+
+# Output
+coverage/
+
+# Mac/Linux
+.DS_Store
+Thumbs.db
